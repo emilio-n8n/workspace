@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@workspace/auth": "workspace:*",
     "@workspace/config": "workspace:*",
     "@workspace/database": "workspace:*",
