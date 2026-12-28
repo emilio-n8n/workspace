@@ -13,11 +13,11 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.1.18",
-    "@tanstack/react-devtools": "0.10.14",
-    "@tanstack/react-router": "1.170.46",
-    "@tanstack/react-router-devtools": "1.167.2",
-    "@tanstack/react-start": "1.169.4",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/react-devtools": "0.10.17",
+    "@tanstack/react-router": "1.172.1",
+    "@tanstack/react-router-devtools": "1.167.7",
+    "@tanstack/react-start": "1.170.3",
     "@workspace/auth": "workspace:*",
     "@workspace/config": "workspace:*",
     "@workspace/database": "workspace:*",
@@ -26,11 +26,11 @@
     "@workspace/ui": "workspace:*",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwindcss": "^4.1.18",
+    "tailwindcss": "^4.3.5",
     "@workspace/sites": "workspace:*",
     "zod": "^4.6.7",
     "@workspace/search": "workspace:*",
-    "nitro": "3.0.260903-beta"
+    "nitro": "3.0.26122300"
   },
   "devDependencies": {
     "@tanstack/devtools-vite": "0.8.6",
